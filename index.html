@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Latidos Pediátricos · Portal de Enfermería Pediátrica — Solangel Posada</title>
+<meta name="description" content="Portal académico de enfermería pediátrica con orientación a cardiología: cinco algoritmos especializados, biblioteca digital, video educativo y glosario. Por Solangel Posada.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="alternate icon" href="favicon.ico">
+<style>
+:root{--navy:#0b2e5e;--blue:#1f6fb5;--sky:#8fd3f4;--teal:#17b5a6;--bg:#fff;--soft:#f3f7fb;--line:#dfe8f1;--ink:#16263a;--mut:#5b6b7e;--sb:270px;--sh:0 6px 20px rgba(11,46,94,.08)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font-family:"Segoe UI",system-ui,-apple-system,Roboto,sans-serif;color:var(--ink);background:var(--bg);line-height:1.6}
+aside{position:fixed;inset:0 auto 0 0;width:var(--sb);background:#fff;border-right:1px solid var(--line);display:flex;flex-direction:column;z-index:30;transition:transform .3s,width .3s;overflow:hidden}
+.brand{display:flex;gap:10px;align-items:center;padding:18px 16px;border-bottom:1px solid var(--line);text-decoration:none;color:var(--navy)}
+.brand img{width:38px;height:38px;flex:none}.brand b{font-size:1.05rem;letter-spacing:-.3px;display:block;line-height:1.1}.brand small{color:var(--mut);font-size:.72rem}
+nav{overflow-y:auto;padding:10px 8px;flex:1}
+nav a{display:flex;gap:11px;align-items:center;padding:9px 12px;margin:2px 0;border-radius:10px;color:var(--mut);text-decoration:none;font-size:.92rem;transition:.2s;white-space:nowrap}
+nav a svg{width:19px;height:19px;flex:none;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+nav a:hover{background:var(--soft);color:var(--navy);transform:translateX(3px)}
+nav a.on{background:linear-gradient(135deg,var(--navy),var(--blue));color:#fff;box-shadow:0 4px 12px rgba(31,111,181,.3)}
+#col{border:0;background:var(--soft);margin:8px;padding:8px;border-radius:10px;cursor:pointer;color:var(--navy);font:inherit;font-size:.85rem}
+body.mini{--sb:68px}body.mini .brand div,body.mini nav a span,body.mini #col span{display:none}body.mini nav a{justify-content:center;padding:11px 0}
+main{margin-left:var(--sb);transition:margin .3s}
+.top{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);display:flex;gap:12px;align-items:center;padding:10px 22px}
+#burger{display:none;border:0;background:var(--navy);color:#fff;width:42px;height:42px;border-radius:10px;font-size:1.3rem;cursor:pointer}
+#q{flex:1;max-width:520px;padding:11px 16px;border:1px solid var(--line);border-radius:30px;font:inherit;background:var(--soft);outline:0}
+#q:focus{border-color:var(--teal);background:#fff;box-shadow:0 0 0 3px rgba(23,181,166,.15)}
+.who{margin-left:auto;font-size:.82rem;color:var(--mut);text-align:right}
+section{padding:56px 34px;max-width:1080px;margin:auto;scroll-margin-top:60px}
+section+section{border-top:1px solid var(--line)}
+h1,h2,h3{color:var(--navy);line-height:1.2;letter-spacing:-.3px}h2{font-size:1.9rem;margin:0 0 6px}h3{margin:0 0 6px}
+.kick{color:var(--teal);font-weight:700;font-size:.78rem;letter-spacing:.12em;text-transform:uppercase}
+.lead{color:var(--mut);max-width:760px;margin:0 0 24px}
+.hero{background:linear-gradient(135deg,#eaf6fd 0%,#fff 55%,#e6faf7 100%);max-width:none;padding:70px 34px}
+.hero>div{max-width:1012px;margin:auto}.hero h1{font-size:clamp(2rem,5vw,3.4rem);margin:8px 0}.hero h1 em{font-style:normal;color:var(--teal)}
+.btn{display:inline-flex;align-items:center;gap:7px;padding:10px 18px;border-radius:30px;border:1px solid var(--navy);background:var(--navy);color:#fff;text-decoration:none;font:inherit;font-size:.9rem;cursor:pointer;transition:.2s}
+.btn:hover{transform:translateY(-2px);box-shadow:var(--sh)}.btn.o{background:#fff;color:var(--navy)}.btn.t{background:var(--teal);border-color:var(--teal)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:18px}
+.card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:20px;box-shadow:var(--sh),inset 0 1px 0 #fff,inset 0 -3px 0 rgba(31,111,181,.07);transition:.25s}
+.card:hover{transform:translateY(-4px);border-color:var(--sky)}
+.card .ic{width:42px;height:42px;border-radius:12px;background:linear-gradient(135deg,var(--sky),var(--teal));display:grid;place-items:center;color:#fff;font-weight:700;margin-bottom:10px}
+.chip{display:inline-block;padding:2px 10px;border-radius:20px;font-size:.72rem;font-weight:600;background:#e4f4f2;color:#0a7d72}.chip.b{background:#e3effa;color:var(--blue)}
+.sub{margin-top:30px;font-size:1.15rem;color:var(--blue)}
+details{border:1px solid var(--line);border-radius:14px;margin:10px 0;background:#fff}summary{cursor:pointer;padding:13px 18px;font-weight:600;color:var(--navy)}details div{padding:0 18px 14px;color:#33465b}details ul{margin:6px 0;padding-left:20px}
+.note{background:#fff8e6;border:1px solid #f1dca0;border-radius:12px;padding:12px 16px;font-size:.88rem;margin:16px 0}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 20px}.tabs button{border:1px solid var(--line);background:var(--soft);padding:8px 14px;border-radius:30px;cursor:pointer;font:inherit;font-size:.88rem;color:var(--navy);transition:.2s}.tabs button.on{background:var(--navy);color:#fff}
+.alg{display:none}.alg.on{display:block}.alg dl{display:grid;grid-template-columns:150px 1fr;gap:10px 18px}.alg dt{font-weight:700;color:var(--blue)}.alg dd{margin:0}
+pre{background:#0d2240;color:#d8ecff;padding:16px;border-radius:12px;overflow:auto;font-size:.82rem;line-height:1.55;margin:0}
+.bar{display:flex;justify-content:space-between;align-items:center;margin:14px 0 8px;gap:8px;flex-wrap:wrap}
+.fl{border:1px solid var(--line);border-radius:14px;padding:12px;overflow:auto;background:var(--soft);text-align:center;cursor:zoom-in}.fl svg{max-width:100%;height:auto}
+.lib .thumb{aspect-ratio:16/10;border-radius:12px;background:var(--soft) center/cover no-repeat;margin-bottom:12px;border:1px solid var(--line)}
+.lib h3{font-size:1.02rem}.lib p{font-size:.88rem;color:var(--mut);margin:6px 0 12px}.lib .row{display:flex;gap:8px;flex-wrap:wrap}
+video{width:100%;max-width:380px;max-height:75vh;border-radius:16px;background:#000;display:block;margin:0 auto;box-shadow:var(--sh)}
+.vwrap{display:grid;grid-template-columns:minmax(0,400px) 1fr;gap:28px;align-items:start}
+#gl{columns:2;column-gap:30px}#gl p{break-inside:avoid;margin:0 0 12px}
+.ref{padding-left:22px}.ref li{margin-bottom:8px}
+#res{position:fixed;top:62px;left:calc(var(--sb) + 22px);width:min(560px,calc(100vw - 30px));max-height:70vh;overflow:auto;background:#fff;border:1px solid var(--line);border-radius:14px;box-shadow:0 12px 36px rgba(11,46,94,.2);z-index:25;display:none;padding:10px}
+#res a{display:block;padding:9px 12px;border-radius:9px;text-decoration:none;color:var(--ink)}#res a:hover{background:var(--soft)}#res small{color:var(--mut);display:block}
+#res .tabs{margin:4px 4px 8px}
+.modal{position:fixed;inset:0;background:rgba(6,20,40,.9);z-index:50;display:none;flex-direction:column}.modal.on{display:flex}
+.mh{display:flex;gap:8px;align-items:center;padding:10px 14px;color:#fff;flex-wrap:wrap}.mh b{flex:1;min-width:140px;font-size:.95rem}.mh button,.mh a{background:rgba(255,255,255,.14);color:#fff;border:0;border-radius:9px;padding:8px 13px;cursor:pointer;font:inherit;text-decoration:none;font-size:.85rem}
+.mb{flex:1;overflow:auto;display:grid;place-items:start center;padding:8px}.mb img{max-width:100%;height:auto;transition:width .15s;border-radius:6px;background:#fff}.mb.z img{max-width:none}
+.mb svg{background:#fff;border-radius:10px;padding:10px;max-width:100%}
+#top{position:fixed;right:18px;bottom:18px;width:46px;height:46px;border-radius:50%;border:0;background:var(--teal);color:#fff;font-size:1.3rem;cursor:pointer;box-shadow:var(--sh);opacity:0;pointer-events:none;transition:.3s;z-index:20}#top.on{opacity:1;pointer-events:auto}
+footer{text-align:center;color:var(--mut);font-size:.82rem;padding:28px;border-top:1px solid var(--line)}
+@media(max-width:860px){aside{transform:translateX(-100%);width:280px}body.open aside{transform:none;box-shadow:0 0 0 100vw rgba(6,20,40,.45)}main{margin-left:0}#burger{display:block}#col{display:none}.who{display:none}
+section{padding:40px 18px}.hero{padding:44px 18px}.vwrap{grid-template-columns:1fr}#gl{columns:1}.alg dl{grid-template-columns:1fr;gap:2px}.alg dd{margin-bottom:10px}#res{left:15px}body.mini{--sb:270px}}
+</style>
+</head>
+<body>
+<aside id="sb">
+ <a class="brand" href="#inicio"><img src="favicon.svg" alt=""><div><b>Latidos Pediátricos</b><small>Enfermería · Cardiología</small></div></a>
+ <nav id="nav"></nav>
+ <button id="col" title="Contraer menú">◀ <span>Contraer menú</span></button>
+</aside>
+<main>
+ <div class="top"><button id="burger" aria-label="Abrir o cerrar menú">☰</button><input id="q" type="search" placeholder="Buscar en el portal…" aria-label="Buscar"><div class="who"><b>Solangel Posada</b><br>Enfermería pediátrica</div></div>
+ <div id="res"></div>
+
+ <section id="inicio" class="hero"><div>
+  <span class="kick">Portal académico · Enfermería pediátrica</span>
+  <h1>Latidos <em>Pediátricos</em></h1>
+  <p class="lead">Un portal para aprender enfermería pediátrica con orientación a cardiología: cinco algoritmos especializados, materiales de clase que se leen sin descargar y un video educativo.</p>
+  <p><b>Solangel Posada</b> · Proyecto académico</p>
+  <p><a class="btn" href="#algoritmos">Ver algoritmos</a> <a class="btn o" href="#documentos">Biblioteca digital</a> <a class="btn o" href="#video">Video</a></p>
+  <div class="note">Contenido con fines <b>educativos</b>. No sustituye protocolos institucionales ni el criterio del equipo de salud.</div>
+ </div></section>
+
+ <section id="presentacion"><span class="kick">Presentación</span><h2>Presentación del proyecto</h2>
+  <p class="lead">Este portal reúne el trabajo de la estudiante en enfermería pediátrica y lo amplía con una orientación a la valoración cardiovascular del niño.</p>
+  <div class="grid">
+   <div class="card"><div class="ic">1</div><h3>Algoritmos</h3><p>Cinco algoritmos con objetivo, procedimiento, decisiones, pseudocódigo y diagrama de flujo.</p></div>
+   <div class="card"><div class="ic">2</div><h3>Biblioteca</h3><p>Presentaciones, tríptico e infografía visibles dentro del sitio, con descarga del archivo original.</p></div>
+   <div class="card"><div class="ic">3</div><h3>Video</h3><p>Video educativo proporcionado para la clase, con reproductor adaptable.</p></div>
+  </div></section>
+
+ <section id="enfermeria"><span class="kick">Contenido</span><h2>Enfermería pediátrica</h2><div id="c-enf"></div></section>
+ <section id="cardiologia"><span class="kick">Contenido</span><h2>Fundamentos de cardiología pediátrica</h2><div id="c-car"></div></section>
+ <section id="algoritmos"><span class="kick">Núcleo del proyecto</span><h2>Algoritmos especializados</h2>
+  <p class="lead">Cinco algoritmos de enfermería pediátrica con orientación cardiovascular. No incluyen dosis ni valores clínicos: donde se necesita una referencia, se remite a la tabla de referencia por edad del protocolo institucional.</p>
+  <div class="tabs" id="atabs"></div><div id="alist"></div></section>
+ <section id="valoracion"><span class="kick">Contenido</span><h2>Valoración y cuidados</h2><div id="c-val"></div></section>
+ <section id="prevencion"><span class="kick">Contenido</span><h2>Prevención y educación</h2><div id="c-pre"></div></section>
+ <section id="documentos"><span class="kick">Biblioteca digital</span><h2>Documentos de clase</h2>
+  <p class="lead">Se leen dentro del sitio. Cada ficha permite descargar el archivo original.</p><div class="grid lib" id="l-doc"></div></section>
+ <section id="presentaciones"><span class="kick">Biblioteca digital</span><h2>Presentaciones</h2>
+  <p class="lead">Diapositivas en su orden original, con navegación y ampliación.</p><div class="grid lib" id="l-ppt"></div></section>
+ <section id="video"><span class="kick">Recurso audiovisual</span><h2>Video educativo</h2>
+  <div class="vwrap"><video controls preload="metadata" poster="poster.jpg" playsinline src="video_educativo.mp4">Tu navegador no admite video HTML5.</video>
+  <div><h3>Video de clase proporcionado</h3><p><span class="chip">Tema relacionado</span> Enfermería pediátrica y su contexto profesional.</p>
+  <p>Video aportado por la estudiante para este proyecto. En las imágenes aparece una presentadora y una pantalla con una línea de tiempo sobre la historia de la enfermería.</p>
+  <p><b>Utilidad académica:</b> complementa los materiales escritos con una explicación oral y sitúa la profesión en su desarrollo histórico.</p>
+  <a class="btn o" href="video_educativo.mp4" download>Descargar video</a></div></div></section>
+ <section id="glosario"><span class="kick">Referencia</span><h2>Glosario</h2><div id="gl"></div></section>
+ <section id="bibliografia"><span class="kick">Referencia</span><h2>Bibliografía</h2>
+  <p class="lead">Fuentes de los materiales de clase y fuentes sanitarias de referencia. Verifica edición y enlace vigente antes de citar.</p><ol class="ref" id="refs"></ol></section>
+ <footer>Latidos Pediátricos · Solangel Posada · Contenido educativo, no sustituye protocolos clínicos.</footer>
+</main>
+<button id="top" aria-label="Volver al inicio">↑</button>
+<div class="modal" id="m"><div class="mh"><b id="mt"></b><span id="mc"></span><button id="pv">◀</button><button id="nx">▶</button><button id="zm">Zoom</button><a id="md" download>Descargar</a><button id="mx">✕ Cerrar</button></div><div class="mb" id="mb"></div></div>
+
+<script>
+const SECS=[["inicio","Inicio","M3 11l9-8 9 8v10H3z"],["presentacion","Presentación del proyecto","M4 4h16v14H4zM8 22h8"],["enfermeria","Enfermería pediátrica","M12 21s-8-5-8-11a4 4 0 0 1 8-1 4 4 0 0 1 8 1c0 6-8 11-8 11z"],["cardiologia","Fundamentos de cardiología pediátrica","M3 12h4l3-7 4 14 3-7h4"],["algoritmos","Algoritmos especializados","M6 3v6a3 3 0 0 0 3 3h6a3 3 0 0 1 3 3v6M6 3H4M18 21h2"],["valoracion","Valoración y cuidados","M9 11l3 3 8-8M4 4h10v4H4z"],["prevencion","Prevención y educación","M12 3l8 4v5c0 5-3 8-8 9-5-1-8-4-8-9V7z"],["documentos","Documentos de clase","M6 2h9l5 5v15H6zM14 2v6h6"],["presentaciones","Presentaciones","M3 4h18v12H3zM12 16v5M8 21h8"],["video","Video educativo","M3 5h14v14H3zM17 10l4-3v10l-4-3"],["glosario","Glosario","M4 4h12a4 4 0 0 1 4 4v12H8a4 4 0 0 1-4-4z"],["bibliografia","Bibliografía","M5 3h14v18l-7-4-7 4z"]];
+const $=s=>document.querySelector(s);
+$("#nav").innerHTML=SECS.map(([id,t,p])=>`<a href="#${id}" data-id="${id}"><svg viewBox="0 0 24 24"><path d="${p}"/></svg><span>${t}</span></a>`).join("");
+
+/* ===== Contenido educativo ===== */
+const det=(t,h)=>`<details><summary>${t}</summary><div>${h}</div></details>`;
+const CONT={
+enf:[["Conceptos fundamentales","<p>La enfermería pediátrica es la rama que cuida a niños y adolescentes: previene enfermedades, promueve la salud y acompaña el crecimiento y desarrollo. También orienta y apoya a padres y familiares. Atiende a pacientes sanos y con enfermedades agudas o crónicas, valorándolos de forma integral y según las necesidades de cada etapa.</p><p><small>Fuente: presentación «Enfermería pediátrica» (material de clase).</small></p>"],
+["Funciones del personal de enfermería","<ul><li>Atender a bebés, niños y adolescentes hasta los 18 años.</li><li>Establecer planes de atención adaptados a cada etapa del desarrollo.</li><li>Recoger información clínica cuando el menor no puede expresarse con claridad.</li><li>Atender urgencias o cuidados intensivos pediátricos.</li><li>Reducir el estrés de los pacientes y tranquilizar a sus familias.</li><li>Asistir al pediatra en consultas o revisiones clínicas.</li></ul><p><small>Fuente: presentación «Enfermería pediátrica».</small></p>"],
+["Características del profesional","<p>Calma ante urgencias, empatía, paciencia y sensibilidad con menores; titulación en Enfermería con especialización en salud infantil; trabajo en equipo; capacidad de observación y decisión clínica; habilidades para explicar tratamientos a niños y familias; interés por la actualización constante.</p>"],
+["Desarrollo infantil","<p>Cada etapa (recién nacido, lactante, preescolar, escolar, adolescente) exige un lenguaje, una forma de explicar y unos cuidados distintos. Observar cómo juega, come, duerme y responde el niño es parte de la valoración. En la lactancia materna exclusiva durante los primeros 6 meses, y con alimentos complementarios hasta los 2 años o más, la leche materna aporta nutrientes y anticuerpos para el desarrollo (infografía «Lactancia materna»).</p>"],
+["Seguridad del paciente","<p>Verificar la identidad del niño, confirmar alergias y antecedentes con la familia, usar las medidas de seguridad del servicio y comunicar cualquier cambio al equipo. En pediatría, un error pequeño puede tener consecuencias grandes: se verifica dos veces y se registra.</p>"],
+["Cuidados pediátricos","<p>Valoración integral, confort, higiene, alimentación, juego terapéutico, administración segura de lo prescrito, educación a la familia y registro. La enfermería pediátrica combina la experiencia clínica con el apoyo emocional. La especialidad oncológica añade control de síntomas (dolor, náuseas, fatiga, mucositis) y apoyo a la familia (presentación «Enfermería pediátrica oncológica»).</p>"],
+["Hospitales pediátricos en Panamá","<p>El material de clase menciona el Hospital de Especialidades Pediátricas, el Hospital del Niño y el Hospital Pediátrico de la Ciudad de la Salud.</p>"]],
+car:[["Anatomía del corazón","<p>El corazón tiene cuatro cavidades: dos aurículas (reciben la sangre) y dos ventrículos (la impulsan), separadas por válvulas que evitan el retroceso. El tabique separa el lado derecho del izquierdo.</p>"],
+["Funcionamiento del sistema cardiovascular","<p>El corazón bombea sangre para llevar oxígeno y nutrientes a los tejidos. Con cada latido, el músculo cardíaco se contrae y se relaja. La frecuencia cardíaca cambia con la edad, el llanto, la fiebre y la actividad, por eso se interpreta siempre con la tabla de referencia por edad.</p>"],
+["Circulación sanguínea","<p><b>Circulación pulmonar:</b> el lado derecho envía sangre a los pulmones para oxigenarla. <b>Circulación sistémica:</b> el lado izquierdo envía sangre oxigenada al resto del cuerpo. Antes del nacimiento la circulación fetal funciona distinto y se reorganiza tras el parto.</p>"],
+["Valoración cardiovascular","<p>Observación del color de piel y labios, esfuerzo respiratorio, perfusión (temperatura y llenado capilar), pulsos, frecuencia y ritmo cardíacos, tolerancia a la alimentación o al juego, cansancio y sudoración. Los hallazgos se comparan con valores de referencia por edad y se comunican al equipo.</p>"],
+["Alteraciones cardiovasculares infantiles","<p>Incluyen cardiopatías congénitas (presentes desde el nacimiento), soplos, alteraciones del ritmo y otras condiciones adquiridas. Su diagnóstico y tratamiento corresponden al equipo médico; enfermería detecta signos de alarma, vigila, registra y educa. Una alteración que afecte al transporte de oxígeno, como la anemia, puede causar palidez, cansancio y respiración acelerada (tríptico «Anemia infantil»).</p>"]],
+val:[["Observación del paciente","<p>Aspecto general, color, actividad, llanto, respiración, hidratación y comportamiento. En lactantes y niños pequeños, la observación y lo que refiere el cuidador sustituyen a la descripción verbal.</p>"],
+["Control de signos vitales","<p>Frecuencia cardíaca, frecuencia respiratoria, temperatura, saturación y presión arterial según el servicio. Los valores esperados dependen de la edad: usa la tabla institucional. Ver algoritmos 2 y 5.</p>"],
+["Registro de información","<p>Registrar valor, hora, condición del niño (dormido, llorando, activo), método y quién lo midió. Lo que no se registra no se puede vigilar en el tiempo.</p>"],
+["Comunicación con familiares","<p>Explicar con lenguaje comprensible qué se hará y por qué, escuchar miedos y dudas, enseñar cuándo pedir ayuda y respetar valores, idioma y cultura (presentación oncológica: «La familia también necesita cuidados»).</p>"],
+["Prevención de riesgos","<p>Identificación del paciente, barandas y entorno seguro, higiene de manos, equipo adecuado al tamaño del niño y comunicación inmediata de cualquier cambio. «Verificar, vigilar, responder.»</p>"]],
+pre:[["Hábitos saludables","<p>Sueño suficiente, higiene, controles de salud periódicos, vacunación según el esquema vigente y ambiente libre de humo.</p>"],
+["Alimentación infantil","<p>Lactancia materna exclusiva los primeros 6 meses y continuada con alimentación complementaria hasta los 2 años o más si madre e hijo lo desean. Para prevenir la anemia: carnes y pescados, legumbres y vegetales, frutas ricas en vitamina C, cereales y huevos (materiales de clase).</p>"],
+["Actividad física","<p>El juego activo diario favorece el crecimiento y la salud del corazón. La anemia y el cansancio pueden reducir la participación en juegos, por eso conviene consultar si el niño se agota con facilidad.</p>"],
+["Signos de alarma","<p>Palidez, cansancio o debilidad, somnolencia, falta de apetito, irritabilidad, dificultad para concentrarse, menor actividad y respiración acelerada o dificultosa (tríptico «Anemia infantil»). Ante dificultad para respirar, coloración azulada o decaimiento marcado, buscar atención de inmediato.</p>"],
+["Educación a padres y cuidadores","<p>Enseñar a observar, a alimentar, a dar los cuidados indicados y a reconocer cuándo consultar. «Prevenir la anemia infantil es sembrar salud y construir un futuro lleno de oportunidades para cada niño.»</p>"]]};
+for(const [k,id] of [["enf","c-enf"],["car","c-car"],["val","c-val"],["pre","c-pre"]])$("#"+id).innerHTML=CONT[k].map(([t,h])=>det(t,h)).join("");
+
+/* ===== Algoritmos ===== */
+const REF_COM="American Heart Association. <i>Pediatric Advanced Life Support (PALS) Provider Manual</i>, edición vigente.";
+const REF_W="Hockenberry, M. J., Wilson, D. y Rodgers, C. C. <i>Wong. Enfermería pediátrica</i> (Wong's Essentials of Pediatric Nursing), edición vigente. Elsevier.";
+const REF_OMS="Organización Mundial de la Salud. <i>Seguridad del paciente</i> (hoja informativa). who.int.";
+const ALG=[
+{t:"Valoración inicial de un paciente pediátrico con signos de posible alteración cardiovascular",
+o:"Realizar una valoración ordenada y segura del niño con signos que sugieren compromiso cardiovascular, para detectar riesgo y activar la ayuda a tiempo.",
+d:"Secuencia de observación, medición y entrevista que prioriza la estabilidad del niño: primero se descarta urgencia, luego se completa la valoración.",
+e:["Edad y peso","Motivo de consulta y relato del cuidador","Antecedentes y alergias","Signos vitales actuales","Aspecto general, color, respiración y perfusión"],
+p:["Identificar al paciente y presentarse al niño y a la familia.","Observar aspecto general, color, esfuerzo respiratorio y nivel de conciencia.","Medir signos vitales y compararlos con la tabla de referencia por edad.","Valorar perfusión y pulsos.","Entrevistar al cuidador: inicio, síntomas, alimentación, cansancio, antecedentes.","Registrar y comunicar al equipo médico."],
+dec:["¿Hay signos de alarma inmediata? Sí: activar la ruta de atención urgente (algoritmo 3). No: completar valoración.","¿Los signos vitales están fuera del rango de referencia por edad? Sí: avisar al equipo y repetir la medición."],
+r:"Valoración completa y registrada, con riesgo clasificado y equipo informado.",
+ps:`ALGORITMO ValoracionInicial
+ ENTRADA: paciente, edad, cuidador
+ identificar(paciente)
+ observar(aspecto, color, respiracion, conciencia)
+ SI hay_signo_de_alarma ENTONCES
+   ejecutar Algoritmo3_SignosDeAlarma
+   TERMINAR
+ FIN SI
+ signos <- medir_signos_vitales()
+ SI fuera_de_referencia(signos, edad) ENTONCES
+   repetir_medicion(); avisar_equipo()
+ FIN SI
+ valorar(perfusion, pulsos)
+ entrevistar(cuidador)
+ registrar(todo); comunicar(equipo)
+FIN`,
+f:[["s","Inicio"],["p","Identificar al paciente y observar aspecto, color y respiración"],["d","¿Signos de alarma inmediata?","Activar ruta de atención urgente (Alg. 3)","Sí"],["p","Medir signos vitales y comparar con la tabla por edad"],["d","¿Fuera de referencia?","Repetir medición y avisar al equipo","Sí"],["p","Valorar perfusión y pulsos; entrevistar al cuidador"],["p","Registrar y comunicar al equipo"],["s","Fin"]],
+s:"Priorizar siempre la estabilidad del niño; no retrasar la ayuda por completar el registro. Verificar identidad y alergias. Mantener al niño acompañado y tranquilo.",
+ref:[REF_W,REF_COM]},
+{t:"Medición y registro de la frecuencia cardíaca según la edad",
+o:"Medir la frecuencia cardíaca de forma fiable y registrarla junto con las condiciones en que se obtuvo.",
+d:"La frecuencia cardíaca normal cambia con la edad y con el estado del niño (llanto, sueño, fiebre, actividad). Se interpreta con la tabla de referencia institucional, sin valores fijos.",
+e:["Edad","Estado del niño (dormido, activo, llorando)","Método disponible (pulso, estetoscopio, monitor)","Tabla de referencia por edad"],
+p:["Lavar manos y explicar el procedimiento al niño y al cuidador.","Procurar que el niño esté lo más tranquilo posible.","Elegir el sitio: apical en lactantes y niños pequeños; radial o braquial según edad y método.","Contar durante el tiempo indicado por el protocolo, valorando ritmo y fuerza.","Comparar con la referencia para su edad.","Registrar valor, hora, método, estado del niño y hallazgos de ritmo."],
+dec:["¿El niño estaba llorando o agitado? Sí: calmarlo y repetir, anotando la condición.","¿El valor está fuera del rango de referencia? Sí: confirmar con segunda medición y avisar al equipo."],
+r:"Frecuencia cardíaca medida, interpretada por edad y registrada con su contexto.",
+ps:`ALGORITMO MedirFC
+ ENTRADA: edad, estado, metodo
+ higiene_manos(); explicar()
+ SI estado = "llorando" ENTONCES calmar() FIN SI
+ fc <- medir(metodo, tiempo_protocolo)
+ ritmo <- valorar_ritmo_y_fuerza()
+ ref <- tabla_referencia(edad)
+ SI fc fuera_de ref ENTONCES
+   fc2 <- medir(metodo, tiempo_protocolo)
+   SI fc2 fuera_de ref ENTONCES avisar_equipo() FIN SI
+ FIN SI
+ registrar(fc, hora, metodo, estado, ritmo)
+FIN`,
+f:[["s","Inicio"],["p","Lavar manos, explicar y calmar al niño"],["p","Medir la frecuencia con el método indicado"],["p","Comparar con la tabla de referencia por edad"],["d","¿Fuera de referencia?","Repetir; si persiste, avisar al equipo","Sí"],["p","Registrar valor, hora, método y estado del niño"],["s","Fin"]],
+s:"No interpretar sin la tabla por edad. Anotar siempre si el niño lloraba o dormía. Usar equipo del tamaño adecuado. Ante duda, medir de nuevo y consultar.",
+ref:[REF_W,REF_COM]},
+{t:"Identificación de signos de alarma cardiovascular y activación de la ruta de atención",
+o:"Reconocer rápidamente los signos que indican posible compromiso cardiovascular y activar la ruta de atención correspondiente.",
+d:"Algoritmo de decisión: cualquier signo de alarma activa aviso inmediato al equipo según el protocolo del servicio.",
+e:["Signos vitales","Color de piel y labios","Esfuerzo respiratorio","Perfusión y pulsos","Nivel de actividad y conciencia","Relato del cuidador"],
+p:["Observar color (palidez, coloración azulada), respiración y conciencia.","Revisar perfusión y pulsos y signos vitales.","Preguntar por cansancio, sudoración con la alimentación, desmayo o dolor.","Comparar con los criterios de alarma del protocolo institucional.","Si hay alarma: no dejar solo al niño, pedir ayuda y activar la ruta.","Registrar hora, hallazgos y a quién se avisó."],
+dec:["¿Hay algún signo de alarma? Sí: activar ruta urgente. No: continuar vigilancia.","¿El niño está inconsciente o sin respiración efectiva? Sí: activar el código de emergencia del servicio."],
+r:"Signos de alarma detectados a tiempo, equipo avisado y ruta activada con registro.",
+ps:`ALGORITMO SignosDeAlarma
+ ENTRADA: hallazgos de la valoracion
+ SI sin_respiracion_efectiva OR inconsciente ENTONCES
+   activar_codigo_emergencia(); TERMINAR
+ FIN SI
+ SI cumple_criterio_alarma(hallazgos, protocolo) ENTONCES
+   pedir_ayuda(); activar_ruta_urgente()
+   mantener_vigilancia_continua()
+ SINO
+   continuar_vigilancia_programada()
+ FIN SI
+ registrar(hora, hallazgos, aviso)
+FIN`,
+f:[["s","Inicio"],["p","Observar color, respiración, perfusión y conciencia"],["d","¿Inconsciente o sin respiración efectiva?","Activar código de emergencia","Sí"],["d","¿Cumple criterio de alarma del protocolo?","Continuar vigilancia programada"],["p","Pedir ayuda y activar la ruta urgente; no dejar solo al niño"],["p","Registrar hora, hallazgos y aviso"],["s","Fin"]],
+s:"No esperar a confirmar para pedir ayuda. Nunca dejar solo al niño en alarma. Los criterios exactos de alarma los define el protocolo institucional.",
+ref:[REF_COM,REF_W,REF_OMS]},
+{t:"Preparación y verificación del paciente pediátrico antes de un procedimiento de evaluación cardiovascular",
+o:"Preparar al niño y a la familia y verificar los requisitos de seguridad antes de un estudio de evaluación cardiovascular.",
+d:"Lista de verificación previa: identidad, indicación, consentimiento del responsable, alergias, ayuno si se indica, equipo y preparación emocional.",
+e:["Orden médica del procedimiento","Identidad del paciente","Consentimiento del responsable","Alergias y antecedentes","Indicaciones previas del servicio"],
+p:["Verificar la orden y la identidad del paciente.","Confirmar consentimiento del padre, madre o responsable legal.","Revisar alergias y las indicaciones previas (por ejemplo, ayuno) que haya dado el servicio.","Explicar el procedimiento al niño con lenguaje y juego adecuados a su edad.","Preparar equipo y ambiente; medir signos vitales basales.","Registrar la verificación y avisar que el paciente está listo."],
+dec:["¿Falta algún requisito (orden, consentimiento, indicaciones)? Sí: no continuar y avisar al equipo.","¿El niño está muy ansioso o inestable? Sí: informar al equipo antes de iniciar."],
+r:"Paciente identificado, informado, con requisitos verificados y signos basales registrados.",
+ps:`ALGORITMO PrepararProcedimiento
+ verificar(orden, identidad)
+ SI NO consentimiento ENTONCES
+   avisar_equipo(); TERMINAR
+ FIN SI
+ revisar(alergias, indicaciones_previas)
+ SI falta_requisito ENTONCES avisar_equipo(); TERMINAR FIN SI
+ explicar(nino, familia)
+ basales <- medir_signos_vitales()
+ SI inestable OR muy_ansioso ENTONCES avisar_equipo() FIN SI
+ registrar_verificacion(); notificar_listo()
+FIN`,
+f:[["s","Inicio"],["p","Verificar orden e identidad del paciente"],["d","¿Hay consentimiento del responsable?","No continuar; avisar al equipo"],["p","Revisar alergias e indicaciones previas"],["d","¿Falta algún requisito?","No continuar; avisar al equipo","Sí"],["p","Explicar al niño y medir signos basales"],["p","Registrar verificación y notificar «listo»"],["s","Fin"]],
+s:"Doble verificación de identidad. No iniciar sin consentimiento ni requisitos completos. Las indicaciones previas las determina el servicio; no improvisarlas.",
+ref:[REF_OMS,REF_W,REF_COM]},
+{t:"Vigilancia y registro de los signos vitales durante la atención de un paciente pediátrico",
+o:"Mantener una vigilancia continua y un registro ordenado de los signos vitales para detectar cambios a tiempo.",
+d:"Ciclo repetido de medir, comparar con la referencia y con la medición anterior, registrar y decidir si se avisa. La frecuencia de control la indica el servicio.",
+e:["Frecuencia de control indicada","Tabla de referencia por edad","Mediciones anteriores","Estado y condición clínica del niño"],
+p:["Establecer los signos y la frecuencia de control indicados.","Medir con el mismo método cuando sea posible.","Comparar con la referencia por edad y con la medición previa.","Valorar al niño: color, respiración, actividad.","Registrar valores, hora y condición del niño.","Avisar al equipo si hay cambio relevante o valor fuera de referencia."],
+dec:["¿Hay tendencia de empeoramiento o valor fuera de referencia? Sí: avisar y aumentar la vigilancia.","¿Hay signo de alarma? Sí: ir al algoritmo 3."],
+r:"Cambios detectados a tiempo y registro completo y comparable en el tiempo.",
+ps:`ALGORITMO VigilarSignosVitales
+ ENTRADA: frecuencia_control, edad
+ MIENTRAS paciente_en_atencion HACER
+   v <- medir_signos_vitales()
+   comparar(v, referencia(edad), v_anterior)
+   valorar(color, respiracion, actividad)
+   SI hay_signo_de_alarma ENTONCES ejecutar Algoritmo3 FIN SI
+   SI empeora OR fuera_de_ref ENTONCES
+     avisar_equipo(); aumentar_vigilancia()
+   FIN SI
+   registrar(v, hora, condicion)
+   esperar(frecuencia_control)
+ FIN MIENTRAS
+FIN`,
+f:[["s","Inicio"],["p","Medir signos vitales según la frecuencia indicada"],["p","Comparar con la referencia por edad y la medición previa"],["d","¿Signo de alarma?","Ir al Algoritmo 3","Sí"],["d","¿Empeora o fuera de referencia?","Seguir con vigilancia habitual"],["p","Avisar al equipo y aumentar la vigilancia"],["p","Registrar valores, hora y condición"],["s","Repetir ciclo / Fin"]],
+s:"Registrar en el momento, no de memoria. Usar el mismo método para que las mediciones sean comparables. Un cambio de tendencia importa aunque el valor aún parezca aceptable.",
+ref:[REF_W,REF_COM,REF_OMS]}];
+
+function wrap(t,n){const w=t.split(" ");let l=[],c="";for(const x of w){if((c+" "+x).trim().length>n){l.push(c);c=x}else c=(c+" "+x).trim()}l.push(c);return l}
+const tx=(l,x,y,lh,cls="")=>l.map((s,i)=>`<text x="${x}" y="${y+(i-(l.length-1)/2)*lh+4}" text-anchor="middle" class="${cls}">${s.replace(/&/g,"&amp;")}</text>`).join("");
+let FID=0;function flow(nodes){const id=++FID;let y=12,cx=190,o="",prev=null;
+ const arrow=(a,b,lab)=>`<line x1="${cx}" y1="${a}" x2="${cx}" y2="${b-1}" stroke="#1f6fb5" stroke-width="1.6" marker-end="url(#ar${id})"/>${lab?`<text x="${cx+8}" y="${(a+b)/2+4}" font-size="11" fill="#0a7d72" font-weight="700">${lab}</text>`:""}`;
+ nodes.forEach(([k,t,no,sl],i)=>{let h,body;
+  if(prev!==null)o+=arrow(prev,y,nodes[i-1][0]=="d"?(nodes[i-1][3]=="Sí"?"No":"Sí"):"");
+  if(k=="s"){h=34;body=`<rect x="${cx-70}" y="${y}" width="140" height="${h}" rx="17" fill="#0b2e5e"/><text x="${cx}" y="${y+22}" text-anchor="middle" fill="#fff" font-size="13" font-weight="600">${t}</text>`}
+  else if(k=="p"){const l=wrap(t,40);h=Math.max(42,l.length*16+16);body=`<rect x="${cx-150}" y="${y}" width="300" height="${h}" rx="10" fill="#fff" stroke="#1f6fb5" stroke-width="1.5"/>${tx(l,cx,y+h/2,16,"p")}`}
+  else{const l=wrap(t,22),nl=wrap(no,20);h=Math.max(84,l.length*15+46,nl.length*14+20);const m=y+h/2;
+   body=`<polygon points="${cx-150},${m} ${cx},${y} ${cx+150},${m} ${cx},${y+h}" fill="#e9f7f5" stroke="#17b5a6" stroke-width="1.6"/>${tx(l,cx,m,15,"d")}<line x1="${cx+150}" y1="${m}" x2="398" y2="${m}" stroke="#c0392b" stroke-width="1.5" marker-end="url(#br${id})"/><text x="${cx+160}" y="${m-6}" font-size="11" fill="#c0392b" font-weight="700">${sl||"No"}</text><rect x="400" y="${m-(nl.length*14+14)/2}" width="150" height="${nl.length*14+14}" rx="9" fill="#fdecea" stroke="#c0392b" stroke-width="1.2"/>${tx(nl,475,m,14,"n")}`}
+  o+=body;prev=y+h;y=prev+26});
+ return `<svg viewBox="0 0 560 ${y}" xmlns="http://www.w3.org/2000/svg" font-family="Segoe UI,Arial,sans-serif"><defs><marker id="ar${id}" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1f6fb5"/></marker><marker id="br${id}" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#c0392b"/></marker></defs><style>.p{font-size:12.5px;fill:#16263a}.d{font-size:12px;fill:#0b2e5e}.n{font-size:11px;fill:#7b241c}</style>${o}</svg>`}
+const li=a=>"<ul>"+a.map(x=>`<li>${x}</li>`).join("")+"</ul>";
+$("#atabs").innerHTML=ALG.map((a,i)=>`<button data-i="${i}" class="${i?"":"on"}">Algoritmo ${i+1}</button>`).join("");
+$("#alist").innerHTML=ALG.map((a,i)=>`<article class="alg card ${i?"":"on"}" id="alg${i+1}"><span class="chip b">Algoritmo ${i+1}</span><h3 style="margin-top:8px">${a.t}</h3><dl>
+<dt>Objetivo</dt><dd>${a.o}</dd><dt>Descripción</dt><dd>${a.d}</dd><dt>Datos de entrada</dt><dd>${li(a.e)}</dd>
+<dt>Procedimiento</dt><dd><ol>${a.p.map(x=>`<li>${x}</li>`).join("")}</ol></dd><dt>Decisiones</dt><dd>${li(a.dec)}</dd><dt>Resultado esperado</dt><dd>${a.r}</dd></dl>
+<div class="bar"><b>Pseudocódigo</b><button class="btn o cp" data-i="${i}">Copiar pseudocódigo</button></div><pre id="ps${i}">${a.ps}</pre>
+<div class="bar"><b>Diagrama de flujo</b><button class="btn o zf" data-i="${i}">Ampliar</button></div><div class="fl zf" data-i="${i}">${flow(a.f)}</div>
+<div class="note"><b>Consideraciones de seguridad:</b> ${a.s}<br><small>Contenido educativo; no sustituye el protocolo institucional.</small></div>
+<b>Referencias</b><ul>${a.ref.map(r=>`<li>${r}</li>`).join("")}</ul></article>`).join("");
+$("#atabs").onclick=e=>{const b=e.target.closest("button");if(!b)return;document.querySelectorAll(".alg,#atabs button").forEach(x=>x.classList.remove("on"));b.classList.add("on");$("#alg"+(+b.dataset.i+1)).classList.add("on")};
+$("#alist").onclick=e=>{const c=e.target.closest(".cp"),z=e.target.closest(".zf");
+ if(c){const t=ALG[c.dataset.i].ps;(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).catch(()=>{const r=document.createElement("textarea");r.value=t;document.body.append(r);r.select();document.execCommand("copy");r.remove()});c.textContent="¡Copiado!";setTimeout(()=>c.textContent="Copiar pseudocódigo",1500)}
+ if(z){const i=z.dataset.i;openM({title:"Algoritmo "+(+i+1)+" · diagrama de flujo",svg:flow(ALG[i].f)})}};
+
+/* ===== Biblioteca ===== */
+const N=(p,n)=>Array.from({length:n},(_,i)=>p+String(i+1).padStart(2,"0")+".jpg");
+const LIB=[
+{id:"enf",sec:"ppt",title:"Enfermería pediátrica",type:"Presentación · PDF",desc:"Presentación de clase de Solangel Posada: qué es la enfermería pediátrica, características, funciones, importancia, hospitales pediátricos en Panamá y conclusión (10 diapositivas).",pages:N("img-enf-",10),orig:"Enfermeria_pediatrica.pdf",kw:"enfermera funciones características importancia hospital del niño panamá conclusión"},
+{id:"onc",sec:"ppt",title:"Enfermería pediátrica oncológica",type:"Presentación · PPTX",desc:"Cuidar, proteger y acompañar a niños y adolescentes durante el cáncer: valoración, seguridad clínica, control de síntomas, familia y competencias (10 diapositivas).",pages:N("img-onc-",10),orig:"Enfermeria-pediatrica-oncologica.pptx",pdf:"Enfermeria-pediatrica-oncologica.pdf",kw:"oncología cáncer síntomas dolor náuseas fatiga mucositis familia seguridad equipo"},
+{id:"ane",sec:"doc",title:"Tríptico: Anemia infantil y sus consecuencias en el desarrollo",type:"Tríptico · PDF",desc:"Qué es la anemia infantil, causas, signos y síntomas, consecuencias y alimentación para prevenirla (2 páginas).",pages:["img-ane-1.jpg","img-ane-2.jpg"],orig:"Triptico_anemia_infantil.pdf",kw:"anemia hemoglobina hierro palidez cansancio alimentación"},
+{id:"lac",sec:"doc",title:"Infografía: Importancia de la lactancia materna",type:"Infografía · PDF",desc:"Beneficios de la lactancia materna para el bebé y para la madre, y hasta qué edad se recomienda.",pages:["img-lac-1.jpg"],orig:"lactancia_materna.pdf",kw:"lactancia leche materna bebé madre beneficios 6 meses"}];
+for(const sec of ["doc","ppt"])$("#l-"+sec).innerHTML=LIB.filter(x=>x.sec==sec).map(x=>`<div class="card"><div class="thumb" style="background-image:url('${x.pages[0]}')"></div><span class="chip">${x.type}</span><h3 style="margin-top:8px">${x.title}</h3><p>${x.desc}</p><div class="row"><button class="btn" data-v="${x.id}">Visualizar</button><a class="btn o" href="${x.orig}" download>Descargar original</a>${x.pdf?`<a class="btn o" href="${x.pdf}" download>PDF</a>`:""}</div></div>`).join("");
+document.querySelectorAll("[data-v]").forEach(b=>b.onclick=()=>openM({lib:LIB.find(x=>x.id==b.dataset.v)}));
+
+/* ===== Visor ===== */
+let cur=null,pg=0;
+function openM(o){cur=o;pg=0;$("#m").classList.add("on");document.body.style.overflow="hidden";render()}
+function render(){const mb=$("#mb");mb.classList.remove("z");const lib=cur.lib;
+ $("#mt").textContent=lib?lib.title:cur.title;$("#zm").textContent="Zoom";
+ for(const id of ["pv","nx","mc"])$("#"+id).style.display=lib?"":"none";
+ if(lib){mb.innerHTML=`<img alt="${lib.title}, página ${pg+1}" src="${lib.pages[pg]}">`;$("#mc").textContent=(pg+1)+" / "+lib.pages.length;$("#md").href=lib.orig;$("#md").style.display="";$("#md").textContent="Descargar original";mb.scrollTop=0}
+ else{mb.innerHTML=cur.svg;$("#md").style.display="none"}}
+const step=d=>{if(cur&&cur.lib){pg=Math.max(0,Math.min(cur.lib.pages.length-1,pg+d));render()}};
+$("#pv").onclick=()=>step(-1);$("#nx").onclick=()=>step(1);$("#zm").onclick=()=>{const z=$("#mb").classList.toggle("z");$("#zm").textContent=z?"Ajustar":"Zoom"};
+const closeM=()=>{$("#m").classList.remove("on");document.body.style.overflow=""};$("#mx").onclick=closeM;
+addEventListener("keydown",e=>{if(!$("#m").classList.contains("on"))return;if(e.key=="Escape")closeM();if(e.key=="ArrowRight")step(1);if(e.key=="ArrowLeft")step(-1)});
+
+/* ===== Glosario y bibliografía ===== */
+const GL=[["Aurícula","Cavidad superior del corazón que recibe la sangre."],["Ventrículo","Cavidad inferior que impulsa la sangre hacia los pulmones o el cuerpo."],["Cardiopatía congénita","Alteración del corazón presente desde el nacimiento."],["Frecuencia cardíaca","Número de latidos por minuto; varía con la edad y el estado del niño."],["Perfusión","Llegada de sangre a los tejidos; se observa en color, temperatura y llenado capilar."],["Soplo cardíaco","Sonido adicional al auscultar el corazón; requiere valoración médica."],["Signos vitales","Medidas básicas de función del cuerpo: frecuencia cardíaca y respiratoria, temperatura, saturación, presión arterial."],["Signo de alarma","Hallazgo que obliga a avisar al equipo y activar la ruta de atención."],["Hemoglobina","Proteína de la sangre que transporta oxígeno; su nivel bajo define la anemia."],["Lactancia materna exclusiva","Alimentación solo con leche materna durante los primeros 6 meses."],["Pseudocódigo","Descripción de un algoritmo en lenguaje cercano al natural."],["Atención centrada en la familia","Enfoque que incluye a padres y cuidadores en las decisiones y cuidados."]];
+$("#gl").innerHTML=GL.map(([a,b])=>`<p><b>${a}.</b> ${b}</p>`).join("");
+const REFS=["Instituto de Formación Continua de la Universidad de Barcelona. (s. f.). <i>Enfermera pediátrica</i>.","Universidad Europea. (2024, 11 de junio). <i>¿Qué es la enfermería pediátrica?</i> Universidad Europea.","Educaweb. (s. f.). <i>¿Qué es un enfermero pediátrico?</i> https://www.educaweb.com/profesion/enfermero-pediatrico-506/",REF_COM,REF_W,REF_OMS,"Organización Mundial de la Salud. <i>Lactancia materna</i> y <i>Anemia</i> (hojas informativas). who.int.","Materiales de clase: tríptico «Anemia infantil», infografía «Lactancia materna» y presentación «Enfermería pediátrica oncológica»."];
+$("#refs").innerHTML=REFS.map(r=>`<li>${r}</li>`).join("");
+
+/* ===== Navegación, menú y buscador ===== */
+const links=[...document.querySelectorAll("nav a")],secs=SECS.map(s=>document.getElementById(s[0]));
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)links.forEach(l=>l.classList.toggle("on",l.dataset.id==e.target.id))}),{rootMargin:"-30% 0px -60% 0px"});secs.forEach(s=>io.observe(s));
+$("#burger").onclick=()=>document.body.classList.toggle("open");
+$("nav").onclick=e=>{if(e.target.closest("a"))document.body.classList.remove("open")};
+$("#col").onclick=()=>{document.body.classList.toggle("mini");const m=document.body.classList.contains("mini");$("#col").firstChild.textContent=m?"▶ ":"◀ "};
+addEventListener("scroll",()=>$("#top").classList.toggle("on",scrollY>500));$("#top").onclick=()=>scrollTo({top:0});
+const IDX=[];secs.forEach((s,i)=>{if(i<1)return;s.querySelectorAll("details,.alg,.card,p,li").forEach(n=>{const t=n.textContent.replace(/\s+/g," ").trim();if(t.length>25)IDX.push({sec:SECS[i][0],name:SECS[i][1],t,cat:["algoritmos"].includes(SECS[i][0])?"Algoritmos":["documentos","presentaciones"].includes(SECS[i][0])?"Biblioteca":"Contenido"})})});
+LIB.forEach(x=>IDX.push({sec:x.sec=="doc"?"documentos":"presentaciones",name:"Biblioteca",t:x.title+" "+x.desc+" "+x.kw,cat:"Biblioteca",lib:x.id}));
+let cat="Todas";const norm=s=>s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"");
+function search(){const q=norm($("#q").value.trim()),r=$("#res");if(q.length<2){r.style.display="none";return}
+ const hits=IDX.filter(x=>(cat=="Todas"||x.cat==cat)&&norm(x.t).includes(q)).slice(0,25);
+ r.innerHTML=`<div class="tabs">${["Todas","Contenido","Algoritmos","Biblioteca"].map(c=>`<button class="${c==cat?"on":""}" data-c="${c}">${c}</button>`).join("")}</div>`+(hits.map((h,i)=>{const p=norm(h.t).indexOf(q),s=h.t.slice(Math.max(0,p-40),p+90);return`<a href="#${h.sec}" data-lib="${h.lib||""}"><b>${h.name}</b><small>…${s}…</small></a>`}).join("")||"<p style='padding:10px'>Sin resultados.</p>");r.style.display="block"}
+$("#q").oninput=search;
+$("#res").onclick=e=>{const b=e.target.closest("[data-c]");if(b){cat=b.dataset.c;search();return}const a=e.target.closest("a");if(a){$("#res").style.display="none";if(a.dataset.lib)setTimeout(()=>openM({lib:LIB.find(x=>x.id==a.dataset.lib)}),250)}};
+document.addEventListener("click",e=>{if(!e.target.closest("#res,#q"))$("#res").style.display="none"});
+</script>
+</body>
+</html>
